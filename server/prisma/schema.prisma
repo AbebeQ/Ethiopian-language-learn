@@ -1,0 +1,87 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Learner {
+  id               String             @id
+  email            String?            @unique
+  passwordHash     String?            @map("password_hash")
+  legacyClaimHash  String?            @map("legacy_claim_hash")
+  displayName      String?            @map("display_name")
+  avatarUrl        String?            @map("avatar_url")
+  avatarData       Bytes?             @map("avatar_data") @db.ByteA
+  avatarMimeType   String?            @map("avatar_mime_type")
+  isOnline         Boolean            @default(false) @map("is_online")
+  leaderboardScore Int                @default(0) @map("leaderboard_score")
+  profileData      Json               @default("{}") @db.JsonB @map("profile_data")
+  sourceLanguage   String             @default("English") @map("source_language")
+  targetLanguage   String             @default("Amharic") @map("target_language")
+  startingLevel    String             @default("Beginner") @map("starting_level")
+  createdAt        DateTime           @default(now()) @db.Timestamptz(6) @map("created_at")
+  updatedAt        DateTime           @default(now()) @db.Timestamptz(6) @map("updated_at")
+  completedLessons CompletedLesson[]
+  courseProgress   LearnerProgress[]
+
+  @@map("learners")
+}
+
+model CompletedLesson {
+  learnerId   String   @map("learner_id")
+  courseKey   String   @map("course_key")
+  completedAt DateTime @default(now()) @db.Timestamptz(6) @map("completed_at")
+  learner     Learner  @relation(fields: [learnerId], references: [id], onDelete: Cascade, onUpdate: NoAction)
+
+  @@id([learnerId, courseKey])
+  @@map("completed_lessons")
+}
+
+model Lesson {
+  id           String   @id
+  title        String
+  level        String
+  skill        String
+  sourceText   String   @map("source_text")
+  grammarNote  String   @map("grammar_note")
+  translations Json     @db.JsonB
+  createdAt    DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
+  updatedAt    DateTime @default(now()) @updatedAt @db.Timestamptz(6) @map("updated_at")
+
+  @@index([level, skill])
+  @@map("lessons")
+}
+
+model LearnerProgress {
+  learnerId    String   @map("learner_id")
+  languageCode String   @map("language_code")
+  data         Json     @default("{}") @db.JsonB
+  updatedAt    DateTime @default(now()) @updatedAt @db.Timestamptz(6) @map("updated_at")
+  learner      Learner  @relation(fields: [learnerId], references: [id], onDelete: Cascade, onUpdate: NoAction)
+
+  @@id([learnerId, languageCode])
+  @@map("learner_progress")
+}
+
+model AppContent {
+  key       String   @id
+  data      Json     @db.JsonB
+  updatedAt DateTime @default(now()) @updatedAt @db.Timestamptz(6) @map("updated_at")
+
+  @@map("app_content")
+}
+
+model ChatMessage {
+  id        String   @id @default(cuid())
+  roomKey   String   @map("room_key")
+  sender    String
+  receiver  String
+  message   String
+  createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
+
+  @@index([roomKey, createdAt])
+  @@map("chat_messages")
+}

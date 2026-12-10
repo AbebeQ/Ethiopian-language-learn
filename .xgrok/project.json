@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "setup": "integrated",
+  "languages": [
+    "JavaScript/TypeScript"
+  ],
+  "stacks": [
+    "Node.js"
+  ],
+  "markers": [
+    "package.json"
+  ],
+  "packageName": "ethiopian-languages",
+  "createdAt": "2026-12-10T12:16:55.771Z",
+  "tool": "xgrok"
+}

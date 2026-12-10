@@ -1,0 +1,2322 @@
+{
+  "languages": [
+    "en",
+    "am",
+    "ti",
+    "om",
+    "aa",
+    "so"
+  ],
+  "skills": [
+    "reading",
+    "listening",
+    "speaking",
+    "writing"
+  ],
+  "reading": [
+    {
+      "id": "Vocabulary",
+      "title": {
+        "en": "Vocabulary",
+        "am": "የቃላት ክምችት",
+        "ti": "ቃላት",
+        "om": "Jechoota",
+        "aa": "Qangara",
+        "so": "Erayada"
+      },
+      "topics": [
+        {
+          "key": "Basic_Words",
+          "title": {
+            "en": "Basic words",
+            "am": "መሰረታዊ ቃላት",
+            "ti": "መሰረታዊ ቃላት",
+            "om": "Jechoota bu'uuraa",
+            "aa": "Qangara",
+            "so": "Erayo aasaasi ah"
+          },
+          "items": [
+            {
+              "en": "Hello",
+              "am": "ሰላም",
+              "ti": "ሰላም",
+              "om": "Akkam",
+              "aa": "Nagaya",
+              "so": "Salaan"
+            },
+            {
+              "en": "Thank you",
+              "am": "አመሰግናለሁ",
+              "ti": "የቐንየለይ",
+              "om": "Galatoomi",
+              "aa": "Gadda gey",
+              "so": "Mahadsanid"
+            },
+            {
+              "en": "Yes",
+              "am": "አዎ",
+              "ti": "እወ",
+              "om": "Eeyye",
+              "aa": "Yeey",
+              "so": "Haa"
+            },
+            {
+              "en": "No",
+              "am": "አይ",
+              "ti": "ኣይፋል",
+              "om": "Lakki",
+              "aa": "Maleey",
+              "so": "Maya"
+            },
+            {
+              "en": "Please",
+              "am": "እባክህ",
+              "ti": "በጃኻ",
+              "om": "Maaloo",
+              "aa": "Fadlan",
+              "so": "Fadlan"
+            },
+            {
+              "en": "Goodbye",
+              "am": "ደህና ሁን",
+              "ti": "ሰላም ኩን",
+              "om": "Nagaatti",
+              "aa": "Nagay",
+              "so": "Nabad gelyo"
+            },
+            {
+              "en": "Excuse me",
+              "am": "ይቅርታ",
+              "ti": "ይቕረታ",
+              "om": "Dhiifama",
+              "aa": "Dhiif",
+              "so": "Iga raali ahow"
+            },
+            {
+              "en": "Good morning",
+              "am": "እንደምን አደርክ",
+              "ti": "ከመይ ሓዲርካ",
+              "om": "Akkam bulte",
+              "aa": "Nagay kassow",
+              "so": "Subax wanaagsan"
+            }
+          ]
+        },
+        {
+          "key": "Family_People",
+          "title": {
+            "en": "Family and people",
+            "am": "ቤተሰብና ሰዎች",
+            "ti": "ስድራን ሰባትን",
+            "om": "Maatii fi namoota",
+            "aa": "Maati",
+            "so": "Qoyska iyo dadka"
+          },
+          "items": [
+            {
+              "en": "Mother",
+              "am": "እናት",
+              "ti": "ኣደ",
+              "om": "Haadha",
+              "aa": "Ina",
+              "so": "Hooyo"
+            },
+            {
+              "en": "Father",
+              "am": "አባት",
+              "ti": "ኣቦ",
+              "om": "Abbaa",
+              "aa": "Aba",
+              "so": "Aabo"
+            },
+            {
+              "en": "Brother",
+              "am": "ወንድም",
+              "ti": "ሓው",
+              "om": "Obboleessa",
+              "aa": "Awwa",
+              "so": "Walaal"
+            },
+            {
+              "en": "Sister",
+              "am": "እህት",
+              "ti": "ሓውቲ",
+              "om": "Obboleettii",
+              "aa": "Awwa barra",
+              "so": "Walaasho"
+            },
+            {
+              "en": "Child",
+              "am": "ልጅ",
+              "ti": "ቆልዓ",
+              "om": "Daa'ima",
+              "aa": "Awka",
+              "so": "Ilmo"
+            },
+            {
+              "en": "Friend",
+              "am": "ጓደኛ",
+              "ti": "ዓርኪ",
+              "om": "Hiriyaa",
+              "aa": "Hiriya",
+              "so": "Saaxiib"
+            },
+            {
+              "en": "Family",
+              "am": "ቤተሰብ",
+              "ti": "ስድራቤት",
+              "om": "Maatii",
+              "aa": "Maati",
+              "so": "Qoys"
+            },
+            {
+              "en": "Person",
+              "am": "ሰው",
+              "ti": "ሰብ",
+              "om": "Nama",
+              "aa": "Num",
+              "so": "Qof"
+            }
+          ]
+        },
+        {
+          "key": "Body_Parts",
+          "title": {
+            "en": "Body parts",
+            "am": "የሰውነት ክፍሎች",
+            "ti": "ኣካላት ሰውነት",
+            "om": "Kutaa qaamaa",
+            "aa": "Qari",
+            "so": "Qaybaha jirka"
+          },
+          "items": [
+            {
+              "en": "Head",
+              "am": "ራስ",
+              "ti": "ርእሲ",
+              "om": "Mataa",
+              "aa": "Guda",
+              "so": "Madax"
+            },
+            {
+              "en": "Eye",
+              "am": "ዓይን",
+              "ti": "ዓይኒ",
+              "om": "Ija",
+              "aa": "Inti",
+              "so": "Il"
+            },
+            {
+              "en": "Ear",
+              "am": "ጆሮ",
+              "ti": "እዝኒ",
+              "om": "Gurra",
+              "aa": "Ayti",
+              "so": "Dheg"
+            },
+            {
+              "en": "Mouth",
+              "am": "አፍ",
+              "ti": "ኣፍ",
+              "om": "Afaan",
+              "aa": "Afa",
+              "so": "Af"
+            },
+            {
+              "en": "Hand",
+              "am": "እጅ",
+              "ti": "ኢድ",
+              "om": "Harka",
+              "aa": "Gaba",
+              "so": "Gacan"
+            },
+            {
+              "en": "Foot",
+              "am": "እግር",
+              "ti": "እግሪ",
+              "om": "Miilla",
+              "aa": "Duddah",
+              "so": "Lug"
+            },
+            {
+              "en": "Nose",
+              "am": "አፍንጫ",
+              "ti": "ኣፍንጫ",
+              "om": "Funyaan",
+              "aa": "San",
+              "so": "San"
+            },
+            {
+              "en": "Heart",
+              "am": "ልብ",
+              "ti": "ልቢ",
+              "om": "Onnee",
+              "aa": "Wadan",
+              "so": "Wadne"
+            }
+          ]
+        },
+        {
+          "key": "Clothing",
+          "title": {
+            "en": "Clothing",
+            "am": "ልብስ",
+            "ti": "ክዳውንቲ",
+            "om": "Uffata",
+            "aa": "Uffata",
+            "so": "Dharka"
+          },
+          "items": [
+            {
+              "en": "Shirt",
+              "am": "ሸሚዝ",
+              "ti": "ሸሚዝ",
+              "om": "Shaati",
+              "aa": "Shaati",
+              "so": "Shaati"
+            },
+            {
+              "en": "Dress",
+              "am": "ቀሚስ",
+              "ti": "ቀሚስ",
+              "om": "Uffata",
+              "aa": "Qamiis",
+              "so": "Dhar"
+            },
+            {
+              "en": "Shoe",
+              "am": "ጫማ",
+              "ti": "ሳእኒ",
+              "om": "Kophee",
+              "aa": "Kophee",
+              "so": "Kab"
+            },
+            {
+              "en": "Hat",
+              "am": "ኮፍያ",
+              "ti": "ቆቢዕ",
+              "om": "Koofiyaa",
+              "aa": "Koofi",
+              "so": "Koofi"
+            },
+            {
+              "en": "Pants",
+              "am": "ሱሪ",
+              "ti": "ሱሪ",
+              "om": "Surii",
+              "aa": "Suri",
+              "so": "Surwaal"
+            },
+            {
+              "en": "Clothes",
+              "am": "ልብስ",
+              "ti": "ክዳን",
+              "om": "Uffata uffataa",
+              "aa": "Uffata",
+              "so": "Dharka"
+            },
+            {
+              "en": "Scarf",
+              "am": "ሻሽ",
+              "ti": "ነጣላ",
+              "om": "Shaashii",
+              "aa": "Shaash",
+              "so": "Garbasaar"
+            },
+            {
+              "en": "Coat",
+              "am": "ኮት",
+              "ti": "ኮት",
+              "om": "Kootii",
+              "aa": "Kooti",
+              "so": "Jaakad"
+            }
+          ]
+        },
+        {
+          "key": "Numbers",
+          "title": {
+            "en": "Numbers",
+            "am": "ቁጥሮች",
+            "ti": "ቁጽርታት",
+            "om": "Lakkoofsota",
+            "aa": "Nambar",
+            "so": "Tirooyinka"
+          },
+          "items": [
+            {
+              "en": "One",
+              "am": "አንድ",
+              "ti": "ሓደ",
+              "om": "Tokko",
+              "aa": "Iniki",
+              "so": "Kow"
+            },
+            {
+              "en": "Two",
+              "am": "ሁለት",
+              "ti": "ክልተ",
+              "om": "Lama",
+              "aa": "Lammay",
+              "so": "Laba"
+            },
+            {
+              "en": "Three",
+              "am": "ሦስት",
+              "ti": "ሰለስተ",
+              "om": "Sadii",
+              "aa": "Sidoh",
+              "so": "Saddex"
+            },
+            {
+              "en": "Four",
+              "am": "አራት",
+              "ti": "ኣርባዕተ",
+              "om": "Afur",
+              "aa": "Ferey",
+              "so": "Afar"
+            },
+            {
+              "en": "Five",
+              "am": "አምስት",
+              "ti": "ሓሙሽተ",
+              "om": "Shan",
+              "aa": "Konoy",
+              "so": "Shan"
+            },
+            {
+              "en": "Six",
+              "am": "ስድስት",
+              "ti": "ሽድሽተ",
+              "om": "Ja'a",
+              "aa": "Lihey",
+              "so": "Lix"
+            },
+            {
+              "en": "Seven",
+              "am": "ሰባት",
+              "ti": "ሸውዓተ",
+              "om": "Torba",
+              "aa": "Malhiin",
+              "so": "Todoba"
+            },
+            {
+              "en": "Eight",
+              "am": "ስምንት",
+              "ti": "ሽሞንተ",
+              "om": "Saddeet",
+              "aa": "Bahar",
+              "so": "Siddeed"
+            }
+          ]
+        },
+        {
+          "key": "Colors_Data",
+          "title": {
+            "en": "Colors",
+            "am": "ቀለሞች",
+            "ti": "ሕብርታት",
+            "om": "Halluuwwan",
+            "aa": "Qasa",
+            "so": "Midabada"
+          },
+          "items": [
+            {
+              "en": "Red",
+              "am": "ቀይ",
+              "ti": "ቀይሕ",
+              "om": "Diimaa",
+              "aa": "Asa",
+              "so": "Cas"
+            },
+            {
+              "en": "Blue",
+              "am": "ሰማያዊ",
+              "ti": "ሰማያዊ",
+              "om": "Cuquliisa",
+              "aa": "Buluug",
+              "so": "Buluug"
+            },
+            {
+              "en": "Green",
+              "am": "አረንጓዴ",
+              "ti": "ቀጠልያ",
+              "om": "Magariisa",
+              "aa": "Ado",
+              "so": "Cagaar"
+            },
+            {
+              "en": "Yellow",
+              "am": "ቢጫ",
+              "ti": "ብጫ",
+              "om": "Keelloo",
+              "aa": "Qado",
+              "so": "Jaalle"
+            },
+            {
+              "en": "White",
+              "am": "ነጭ",
+              "ti": "ጻዕዳ",
+              "om": "Adii",
+              "aa": "Adda",
+              "so": "Caddaan"
+            },
+            {
+              "en": "Black",
+              "am": "ጥቁር",
+              "ti": "ጸሊም",
+              "om": "Gurraacha",
+              "aa": "Data",
+              "so": "Madow"
+            },
+            {
+              "en": "Brown",
+              "am": "ቡናማ",
+              "ti": "ቡናዊ",
+              "om": "Buna",
+              "aa": "Buna",
+              "so": "Bun"
+            },
+            {
+              "en": "Orange",
+              "am": "ብርቱካናማ",
+              "ti": "ብርቱካናዊ",
+              "om": "Burtukaana",
+              "aa": "Burtukaan",
+              "so": "Liin"
+            }
+          ]
+        },
+        {
+          "key": "Food_Data",
+          "title": {
+            "en": "Food and drinks",
+            "am": "ምግብና መጠጦች",
+            "ti": "መግብን መስተን",
+            "om": "Nyaataa fi dhugaatii",
+            "aa": "Maqah",
+            "so": "Cunto iyo cabitaano"
+          },
+          "items": [
+            {
+              "en": "Water",
+              "am": "ውሃ",
+              "ti": "ማይ",
+              "om": "Bishaan",
+              "aa": "Lee",
+              "so": "Biyo"
+            },
+            {
+              "en": "Bread",
+              "am": "ዳቦ",
+              "ti": "ባኒ",
+              "om": "Daabboo",
+              "aa": "Dabbo",
+              "so": "Rooti"
+            },
+            {
+              "en": "Coffee",
+              "am": "ቡና",
+              "ti": "ቡን",
+              "om": "Buna",
+              "aa": "Bun",
+              "so": "Qaxwo"
+            },
+            {
+              "en": "Milk",
+              "am": "ወተት",
+              "ti": "ጸባ",
+              "om": "Aannan",
+              "aa": "Caan",
+              "so": "Caano"
+            },
+            {
+              "en": "Meat",
+              "am": "ሥጋ",
+              "ti": "ስጋ",
+              "om": "Foon",
+              "aa": "Cado",
+              "so": "Hilib"
+            },
+            {
+              "en": "Tea",
+              "am": "ሻይ",
+              "ti": "ሻሂ",
+              "om": "Shaayii",
+              "aa": "Shay",
+              "so": "Shaah"
+            },
+            {
+              "en": "Salt",
+              "am": "ጨው",
+              "ti": "ጨው",
+              "om": "Soogidda",
+              "aa": "Qas",
+              "so": "Cusbo"
+            },
+            {
+              "en": "Honey",
+              "am": "ማር",
+              "ti": "መዓር",
+              "om": "Damma",
+              "aa": "Malab",
+              "so": "Malab"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Phrases and Expressions",
+      "title": {
+        "en": "Phrases and Expressions",
+        "am": "ሐረጎችና መግለጫዎች",
+        "ti": "ሓረጋትን ኣቃሓትን",
+        "om": "Himaawwaniifi ibsa",
+        "aa": "Weedho",
+        "so": "Weedhaha"
+      },
+      "topics": [
+        {
+          "key": "Greetings_Phrases",
+          "title": {
+            "en": "Greetings",
+            "am": "ሰላምታ",
+            "ti": "ሰላምታ",
+            "om": "Nagaa",
+            "aa": "Nagay",
+            "so": "Salaan"
+          },
+          "items": [
+            {
+              "en": "How are you?",
+              "am": "እንዴት ነህ?",
+              "ti": "ከመይ ኣለኻ?",
+              "om": "Akkam jirta?",
+              "aa": "Nagay le?",
+              "so": "Sidee tahay?"
+            },
+            {
+              "en": "I am fine",
+              "am": "ደህና ነኝ",
+              "ti": "ጽቡቕ ኣለኹ",
+              "om": "Nagaan jira",
+              "aa": "Anu nagay",
+              "so": "Waan fiicanahay"
+            },
+            {
+              "en": "What is your name?",
+              "am": "ስምህ ማን ነው?",
+              "ti": "ሽምካ መን እዩ?",
+              "om": "Maqaan kee eenyu?",
+              "aa": "Migaq ta magah?",
+              "so": "Magacaa?"
+            },
+            {
+              "en": "My name is Abebe",
+              "am": "ስሜ አበበ ነው",
+              "ti": "ሽመይ አበበ እዩ",
+              "om": "Maqaan koo Abebe dha",
+              "aa": "Migaq yi Abebe",
+              "so": "Magacaygu waa Abebe"
+            },
+            {
+              "en": "Nice to meet you",
+              "am": "ስለተዋወቅን ደስ ብሎኛል",
+              "ti": "ምስ ምልላይካ ሓጎሰኒ",
+              "om": "Simannaan gammade",
+              "aa": "Nagay ku arke",
+              "so": "Waan ku faraxsanahay"
+            },
+            {
+              "en": "See you later",
+              "am": "ቆይተን እንገናኝ",
+              "ti": "ድሓር ክንራኸብ",
+              "om": "Booda wal agarra",
+              "aa": "Aqan nagay",
+              "so": "Waan is arki doonaa"
+            },
+            {
+              "en": "Good night",
+              "am": "ደህና እደር",
+              "ti": "ደሓን ለይቲ",
+              "om": "Halkan nagaa",
+              "aa": "Nagay kassow",
+              "so": "Habeen wanaagsan"
+            },
+            {
+              "en": "Welcome",
+              "am": "እንኳን ደህና መጡ",
+              "ti": "እንቋዕ ብደሓን መጻእኩም",
+              "om": "Baga nagaan dhuftan",
+              "aa": "Nagay tuclaya",
+              "so": "Soo dhawoow"
+            }
+          ]
+        },
+        {
+          "key": "Polite_Phrases",
+          "title": {
+            "en": "Polite expressions",
+            "am": "የትህትና አገላለጾች",
+            "ti": "ናይ ስነ-ስርዓት ኣዘራርባ",
+            "om": "Jechoota kabajaa",
+            "aa": "Gadda",
+            "so": "Hadallo xushmad leh"
+          },
+          "items": [
+            {
+              "en": "Please help me",
+              "am": "እባክህ እርዳኝ",
+              "ti": "በጃኻ ሓግዘኒ",
+              "om": "Maaloo na gargaari",
+              "aa": "Fadlan an gargaari",
+              "so": "Fadlan i caawi"
+            },
+            {
+              "en": "I am sorry",
+              "am": "አዝናለሁ",
+              "ti": "ይቕረታ",
+              "om": "Dhiifama",
+              "aa": "Dhiif",
+              "so": "Waan ka xumahay"
+            },
+            {
+              "en": "No problem",
+              "am": "ምንም አይደል",
+              "ti": "ጸገም የለን",
+              "om": "Rakkoo hin qabu",
+              "aa": "Dhibi maleey",
+              "so": "Wax dhib ah ma jiro"
+            },
+            {
+              "en": "You are welcome",
+              "am": "አንተው",
+              "ti": "ኣይትጸገም",
+              "om": "Gammachuun",
+              "aa": "Nagay",
+              "so": "Adaa mudan"
+            },
+            {
+              "en": "I do not understand",
+              "am": "አልገባኝም",
+              "ti": "ኣይተረድኣንን",
+              "om": "Naaf hin galle",
+              "aa": "Fahim maleey",
+              "so": "Ma fahmin"
+            },
+            {
+              "en": "Please speak slowly",
+              "am": "እባክህ ቀስ በል",
+              "ti": "በጃኻ ቀስ ኢልካ ተዛረብ",
+              "om": "Maaloo suuta jedhi",
+              "aa": "Fadlan suuta dubaah",
+              "so": "Fadlan si tartiib ah u hadal"
+            },
+            {
+              "en": "Please repeat that",
+              "am": "እባክህ ድገምልኝ",
+              "ti": "በጃኻ ደጊምካ በለኒ",
+              "om": "Maaloo irra deebi'i",
+              "aa": "Fadlan daga dubaah",
+              "so": "Fadlan mar kale ii celi"
+            },
+            {
+              "en": "Thank you very much",
+              "am": "በጣም አመሰግናለሁ",
+              "ti": "ብጣዕሚ የቐንየለይ",
+              "om": "Baay'ee galatoomi",
+              "aa": "Gadda gey",
+              "so": "Aad baad u mahadsan tahay"
+            }
+          ]
+        },
+        {
+          "key": "Question_Phrases",
+          "title": {
+            "en": "Asking questions",
+            "am": "ጥያቄ መጠየቅ",
+            "ti": "ሕቶ ምሕታት",
+            "om": "Gaaffii gaafachuu",
+            "aa": "Mah",
+            "so": "Weydiimo"
+          },
+          "items": [
+            {
+              "en": "Who is that?",
+              "am": "ያ ማን ነው?",
+              "ti": "እቲ መን እዩ?",
+              "om": "Sun eenyu?",
+              "aa": "Walih ayyi?",
+              "so": "Kaasi waa kuma?"
+            },
+            {
+              "en": "What is this?",
+              "am": "ይህ ምንድን ነው?",
+              "ti": "እዚ እንታይ እዩ?",
+              "om": "Kun maal?",
+              "aa": "Ta mah?",
+              "so": "Kani waa maxay?"
+            },
+            {
+              "en": "Where are you going?",
+              "am": "ወዴት ትሄዳለህ?",
+              "ti": "ናበይ ትኸይድ?",
+              "om": "Eessa deemta?",
+              "aa": "Hinnay fana?",
+              "so": "Xaggee ayaad u socotaa?"
+            },
+            {
+              "en": "When do we meet?",
+              "am": "መቼ እንገናኛለን?",
+              "ti": "መዓስ ንራኸብ?",
+              "om": "Yoom wal agarra?",
+              "aa": "Marru nagay?",
+              "so": "Goorma ayaan kulannaa?"
+            },
+            {
+              "en": "Why are you late?",
+              "am": "ለምን ዘገየህ?",
+              "ti": "ስለምንታይ ደንጒየካ?",
+              "om": "Maaliif ture?",
+              "aa": "Mah lee?",
+              "so": "Maxaad u soo daahday?"
+            },
+            {
+              "en": "How do you say this?",
+              "am": "ይህን እንዴት ትላለህ?",
+              "ti": "እዚ ከመይ ትብሎ?",
+              "om": "Kana akkamitti jetta?",
+              "aa": "Ta isih tanih?",
+              "so": "Tan sidee baa loo yiraahdaa?"
+            },
+            {
+              "en": "How many do you want?",
+              "am": "ስንት ትፈልጋለህ?",
+              "ti": "ክንደይ ትደሊ?",
+              "om": "Meeqa barbaadda?",
+              "aa": "Meqih faxa?",
+              "so": "Immisa ayaad rabtaa?"
+            },
+            {
+              "en": "Which one do you want?",
+              "am": "የትኛውን ትፈልጋለህ?",
+              "ti": "ኣየናይ ትደሊ?",
+              "om": "Kam barbaadda?",
+              "aa": "Ayyi ta faxa?",
+              "so": "Kee baad rabtaa?"
+            }
+          ]
+        },
+        {
+          "key": "Daily_Phrases",
+          "title": {
+            "en": "Daily needs",
+            "am": "ዕለታዊ ፍላጎቶች",
+            "ti": "መዓልታዊ ድሌታት",
+            "om": "Fedhii guyyaa",
+            "aa": "Faxxim",
+            "so": "Baahiyaha maalinlaha"
+          },
+          "items": [
+            {
+              "en": "I want water",
+              "am": "ውሃ እፈልጋለሁ",
+              "ti": "ማይ እደሊ",
+              "om": "Bishaan nan barbaada",
+              "aa": "Lee faxa",
+              "so": "Biyo ayaan rabaa"
+            },
+            {
+              "en": "How much is this?",
+              "am": "ይህ ስንት ነው?",
+              "ti": "እዚ ክንደይ እዩ?",
+              "om": "Kun meeqa?",
+              "aa": "Ta meqih?",
+              "so": "Kan waa immisa?"
+            },
+            {
+              "en": "Where is the market?",
+              "am": "ገበያው የት ነው?",
+              "ti": "ዕዳጋ ኣበይ ኣሎ?",
+              "om": "Gabaan eessa jira?",
+              "aa": "Suuq hinnay?",
+              "so": "Suuqa xaggee ku yaal?"
+            },
+            {
+              "en": "I am hungry",
+              "am": "ተርቤያለሁ",
+              "ti": "ጥሜተኒ",
+              "om": "Beela'eera",
+              "aa": "Akke faxa",
+              "so": "Waan gaajoonahay"
+            },
+            {
+              "en": "I am thirsty",
+              "am": "ጠምቶኛል",
+              "ti": "ጠምየ",
+              "om": "Deebuu'eera",
+              "aa": "Lee baaha",
+              "so": "Waan harraad qabaa"
+            },
+            {
+              "en": "I need help",
+              "am": "እርዳታ እፈልጋለሁ",
+              "ti": "ሓገዝ እደሊ",
+              "om": "Gargaarsa nan barbaada",
+              "aa": "Gargaar faxa",
+              "so": "Caawimaad ayaan u baahanahay"
+            },
+            {
+              "en": "Open the door",
+              "am": "በሩን ክፈት",
+              "ti": "ማዕጾ ክፈት",
+              "om": "Balbala bani",
+              "aa": "Balbala fakh",
+              "so": "Albaabka fur"
+            },
+            {
+              "en": "Where is the toilet?",
+              "am": "ሽንት ቤቱ የት ነው?",
+              "ti": "ሽቓቕ ኣበይ ኣሎ?",
+              "om": "Mana fincaanii eessa?",
+              "aa": "Xaray hinnay?",
+              "so": "Musqusha xaggee?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Grammar",
+      "title": {
+        "en": "Grammar",
+        "am": "ሰዋሰው",
+        "ti": "ሰዋሰው",
+        "om": "Seera jechootaa",
+        "aa": "Gramar",
+        "so": "Naxwaha"
+      },
+      "topics": [
+        {
+          "key": "Pronouns",
+          "title": {
+            "en": "Pronouns",
+            "am": "ተውላጠ ስሞች",
+            "ti": "ኣስማት",
+            "om": "Maq-dabalta",
+            "aa": "Anu atu",
+            "so": "Magac-u-yeelka"
+          },
+          "items": [
+            {
+              "en": "I",
+              "am": "እኔ",
+              "ti": "ኣነ",
+              "om": "Ani",
+              "aa": "Anu",
+              "so": "Aniga"
+            },
+            {
+              "en": "You",
+              "am": "አንተ",
+              "ti": "ንስኻ",
+              "om": "Ati",
+              "aa": "Atu",
+              "so": "Adiga"
+            },
+            {
+              "en": "He",
+              "am": "እሱ",
+              "ti": "ንሱ",
+              "om": "Inni",
+              "aa": "Usuk",
+              "so": "Isaga"
+            },
+            {
+              "en": "She",
+              "am": "እሷ",
+              "ti": "ንሳ",
+              "om": "Isheen",
+              "aa": "Is",
+              "so": "Iyada"
+            },
+            {
+              "en": "We",
+              "am": "እኛ",
+              "ti": "ንሕና",
+              "om": "Nuti",
+              "aa": "Nanu",
+              "so": "Annaga"
+            },
+            {
+              "en": "They",
+              "am": "እነሱ",
+              "ti": "ንሳቶም",
+              "om": "Isaan",
+              "aa": "Usun",
+              "so": "Iyaga"
+            },
+            {
+              "en": "My",
+              "am": "የእኔ",
+              "ti": "ናተይ",
+              "om": "Koo",
+              "aa": "Yi",
+              "so": "Kayga"
+            },
+            {
+              "en": "Your",
+              "am": "ያንተ",
+              "ti": "ናትካ",
+              "om": "Kee",
+              "aa": "Ku",
+              "so": "Kaaga"
+            }
+          ]
+        },
+        {
+          "key": "To_Be",
+          "title": {
+            "en": "To be",
+            "am": "መሆን",
+            "ti": "ምዃን",
+            "om": "Ta'uu",
+            "aa": "Mabla",
+            "so": "Noqoshada"
+          },
+          "items": [
+            {
+              "en": "I am a student",
+              "am": "እኔ ተማሪ ነኝ",
+              "ti": "ኣነ ተምሃራይ እየ",
+              "om": "Ani barataa dha",
+              "aa": "Anu baratto",
+              "so": "Waxaan ahay arday"
+            },
+            {
+              "en": "You are a teacher",
+              "am": "አንተ መምህር ነህ",
+              "ti": "ንስኻ መምህር ኢኻ",
+              "om": "Ati barsiisaa dha",
+              "aa": "Atu macallin",
+              "so": "Adigu macallin baad tahay"
+            },
+            {
+              "en": "This is a book",
+              "am": "ይህ መጽሐፍ ነው",
+              "ti": "እዚ መጽሓፍ እዩ",
+              "om": "Kun kitaaba",
+              "aa": "Ta kitaab",
+              "so": "Kani waa buug"
+            },
+            {
+              "en": "That is a house",
+              "am": "ያ ቤት ነው",
+              "ti": "እቲ ገዛ እዩ",
+              "om": "Sun mana",
+              "aa": "Walih buxa",
+              "so": "Kaasi waa guri"
+            },
+            {
+              "en": "We are friends",
+              "am": "እኛ ጓደኞች ነን",
+              "ti": "ንሕና ዓርከኛታት ኢና",
+              "om": "Nuti hiriyaa dha",
+              "aa": "Nanu hiriya",
+              "so": "Annagu saaxiibbaan nahay"
+            },
+            {
+              "en": "She is happy",
+              "am": "እሷ ደስ ብሏታል",
+              "ti": "ንሳ ሕጉሳ እያ",
+              "om": "Isheen gammaddi",
+              "aa": "Is farax",
+              "so": "Iyadu way faraxsan tahay"
+            },
+            {
+              "en": "They are here",
+              "am": "እነሱ እዚህ ናቸው",
+              "ti": "ንሳቶም ኣብዚ ኣለዉ",
+              "om": "Isaan as jiru",
+              "aa": "Usun ta",
+              "so": "Iyagu halkan way joogaan"
+            },
+            {
+              "en": "It is good",
+              "am": "ጥሩ ነው",
+              "ti": "ጽቡቕ እዩ",
+              "om": "Gaarii dha",
+              "aa": "Mabla",
+              "so": "Waa wanaagsan"
+            }
+          ]
+        },
+        {
+          "key": "Present_Actions",
+          "title": {
+            "en": "Present actions",
+            "am": "የአሁን ተግባራት",
+            "ti": "ናይ ሕጂ ተግባራት",
+            "om": "Gocha ammaa",
+            "aa": "Shuquul",
+            "so": "Ficilada hadda"
+          },
+          "items": [
+            {
+              "en": "I am learning",
+              "am": "እየተማርኩ ነው",
+              "ti": "እምሃር ኣለኹ",
+              "om": "Barachaan jira",
+              "aa": "Barahiyya",
+              "so": "Waxaan baranayaa"
+            },
+            {
+              "en": "I am eating",
+              "am": "እየበላሁ ነው",
+              "ti": "ይበልዕ ኣለኹ",
+              "om": "Nyaachaan jira",
+              "aa": "Akke",
+              "so": "Waxaan cunayaa"
+            },
+            {
+              "en": "I am going",
+              "am": "እየሄድኩ ነው",
+              "ti": "ይኸይድ ኣለኹ",
+              "om": "Deemaa jira",
+              "aa": "Fana",
+              "so": "Waxaan socdaa"
+            },
+            {
+              "en": "I am speaking",
+              "am": "እየተናገርኩ ነው",
+              "ti": "እዛረብ ኣለኹ",
+              "om": "Dubbachaan jira",
+              "aa": "Dubaahiyya",
+              "so": "Waxaan hadlayaa"
+            },
+            {
+              "en": "She is reading",
+              "am": "እሷ እያነበበች ነው",
+              "ti": "ንሳ ትንብብ ኣላ",
+              "om": "Isheen dubbisaa jirti",
+              "aa": "Is qari",
+              "so": "Iyadu way akhrinaysaa"
+            },
+            {
+              "en": "We are working",
+              "am": "እየሠራን ነው",
+              "ti": "ንሰርሕ ኣለና",
+              "om": "Hojjachaa jirra",
+              "aa": "Nani shuquli",
+              "so": "Waxaan shaqaynaynaa"
+            },
+            {
+              "en": "They are coming",
+              "am": "እየመጡ ነው",
+              "ti": "ይመጹ ኣለዉ",
+              "om": "Dhufaa jiru",
+              "aa": "Usun yamaate",
+              "so": "Way imanayaan"
+            },
+            {
+              "en": "He is drinking water",
+              "am": "ውሃ እየጠጣ ነው",
+              "ti": "ማይ ይሰቲ ኣሎ",
+              "om": "Bishaan dhugaa jira",
+              "aa": "Lee cab",
+              "so": "Biyo ayuu cabbayaa"
+            }
+          ]
+        },
+        {
+          "key": "Question_Grammar",
+          "title": {
+            "en": "Question words",
+            "am": "የጥያቄ ቃላት",
+            "ti": "ናይ ሕቶ ቃላት",
+            "om": "Jechoota gaaffii",
+            "aa": "Mah hinnay",
+            "so": "Erayada su'aasha"
+          },
+          "items": [
+            {
+              "en": "Who?",
+              "am": "ማን?",
+              "ti": "መን?",
+              "om": "Eenyu?",
+              "aa": "Ayyi?",
+              "so": "Yaa?"
+            },
+            {
+              "en": "What?",
+              "am": "ምን?",
+              "ti": "እንታይ?",
+              "om": "Maal?",
+              "aa": "Mah?",
+              "so": "Maxaa?"
+            },
+            {
+              "en": "Where?",
+              "am": "የት?",
+              "ti": "ኣበይ?",
+              "om": "Eessa?",
+              "aa": "Hinnay?",
+              "so": "Xaggee?"
+            },
+            {
+              "en": "When?",
+              "am": "መቼ?",
+              "ti": "መዓስ?",
+              "om": "Yoom?",
+              "aa": "Marru?",
+              "so": "Goorma?"
+            },
+            {
+              "en": "Why?",
+              "am": "ለምን?",
+              "ti": "ስለምንታይ?",
+              "om": "Maaliif?",
+              "aa": "Mah lee?",
+              "so": "Maxaa yeelay?"
+            },
+            {
+              "en": "How?",
+              "am": "እንዴት?",
+              "ti": "ከመይ?",
+              "om": "Akkamitti?",
+              "aa": "Isih?",
+              "so": "Sidee?"
+            },
+            {
+              "en": "How many?",
+              "am": "ስንት?",
+              "ti": "ክንደይ?",
+              "om": "Meeqa?",
+              "aa": "Meqih?",
+              "so": "Immisa?"
+            },
+            {
+              "en": "Which?",
+              "am": "የትኛው?",
+              "ti": "ኣየናይ?",
+              "om": "Kam?",
+              "aa": "Ayyi ta?",
+              "so": "Kee?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Dialogues and Conversations",
+      "title": {
+        "en": "Dialogues and Conversations",
+        "am": "ውይይቶችና ንግግሮች",
+        "ti": "ዝርርባትን ዕላላታትን",
+        "om": "Haasawaa fi walhaasa",
+        "aa": "Dubbo",
+        "so": "Wadahadalka"
+      },
+      "topics": [
+        {
+          "key": "Meeting_Dialogue",
+          "title": {
+            "en": "Meeting someone",
+            "am": "ሰው መገናኘት",
+            "ti": "ሰብ ምርካብ",
+            "om": "Nama simachuu",
+            "aa": "Num arke",
+            "so": "Qof la kulanka"
+          },
+          "items": [
+            {
+              "en": "Hello, how are you?",
+              "am": "ሰላም፣ እንዴት ነህ?",
+              "ti": "ሰላም፣ ከመይ ኣለኻ?",
+              "om": "Akkam, akkam jirta?",
+              "aa": "Nagaya, nagay le?",
+              "so": "Salaan, sidee tahay?"
+            },
+            {
+              "en": "I am fine, thank you",
+              "am": "ደህና ነኝ፣ አመሰግናለሁ",
+              "ti": "ጽቡቕ ኣለኹ፣ የቐንየለይ",
+              "om": "Nagaan jira, galatoomi",
+              "aa": "Anu nagay, gadda gey",
+              "so": "Waan fiicanahay, mahadsanid"
+            },
+            {
+              "en": "Where are you from?",
+              "am": "ከየት ነህ?",
+              "ti": "ካበይ ኢኻ?",
+              "om": "Eessaa dhufte?",
+              "aa": "Hinnay tu?",
+              "so": "Xaggee ka timid?"
+            },
+            {
+              "en": "I am from Ethiopia",
+              "am": "ከኢትዮጵያ ነኝ",
+              "ti": "ካብ ኢትዮጵያ እየ",
+              "om": "Itoophiyaa irraa dhufe",
+              "aa": "Itoobiya tu",
+              "so": "Waxaan ka imid Itoobiya"
+            },
+            {
+              "en": "What do you do?",
+              "am": "ሥራህ ምንድን ነው?",
+              "ti": "ስራሕካ እንታይ እዩ?",
+              "om": "Hojii kee maal?",
+              "aa": "Shuquli ta mah?",
+              "so": "Shaqadaadu waa maxay?"
+            },
+            {
+              "en": "I am a student",
+              "am": "ተማሪ ነኝ",
+              "ti": "ተምሃራይ እየ",
+              "om": "Ani barataa dha",
+              "aa": "Anu baratto",
+              "so": "Waxaan ahay arday"
+            },
+            {
+              "en": "Glad to meet you",
+              "am": "ስለተገናኘን ደስ ብሎኛል",
+              "ti": "ምስ ምርኻብካ ሓጎሰኒ",
+              "om": "Wal arguun gammada",
+              "aa": "Nagay ku arke",
+              "so": "Waan ku faraxsanahay inaan ku arko"
+            },
+            {
+              "en": "Goodbye for now",
+              "am": "ለጊዜው ደህና ሁን",
+              "ti": "ንሕጂ ሰላም ኩን",
+              "om": "Ammaaf nagaatti",
+              "aa": "Aqan nagay",
+              "so": "Hadda nabad gelyo"
+            }
+          ]
+        },
+        {
+          "key": "Market_Dialogue",
+          "title": {
+            "en": "At the market",
+            "am": "በገበያ",
+            "ti": "ኣብ ዕዳጋ",
+            "om": "Gabaatti",
+            "aa": "Suuq",
+            "so": "Suuqa"
+          },
+          "items": [
+            {
+              "en": "How much is the bread?",
+              "am": "ዳቦው ስንት ነው?",
+              "ti": "እቲ ባኒ ክንደይ እዩ?",
+              "om": "Daabboon meeqa?",
+              "aa": "Dabbo meqih?",
+              "so": "Rootiga waa immisa?"
+            },
+            {
+              "en": "It is ten birr",
+              "am": "አሥር ብር ነው",
+              "ti": "ዓሰርተ ብር እዩ",
+              "om": "Kurna birrii",
+              "aa": "Tabna bir",
+              "so": "Waa toban birr"
+            },
+            {
+              "en": "I will take two",
+              "am": "ሁለት እወስዳለሁ",
+              "ti": "ክልተ ክወስድ እየ",
+              "om": "Lama fudhadha",
+              "aa": "Lammay faxa",
+              "so": "Laba ayaan qaadanayaa"
+            },
+            {
+              "en": "Do you have coffee?",
+              "am": "ቡና አለ?",
+              "ti": "ቡን ኣሎ ዶ?",
+              "om": "Buna qabdaa?",
+              "aa": "Bun le?",
+              "so": "Qaxwo ma leedahay?"
+            },
+            {
+              "en": "Yes, here it is",
+              "am": "አዎ፣ ይኸው",
+              "ti": "እወ፣ እዚ እዩ",
+              "om": "Eeyye, kunooti",
+              "aa": "Yeey, ta",
+              "so": "Haa, waa kan"
+            },
+            {
+              "en": "That is too expensive",
+              "am": "በጣም ውድ ነው",
+              "ti": "ብጣዕሚ ክቡር እዩ",
+              "om": "Baay'ee gatiidha",
+              "aa": "Mabla qaali",
+              "so": "Waa qaali"
+            },
+            {
+              "en": "Please give a discount",
+              "am": "እባክህ ቀንስልኝ",
+              "ti": "በጃኻ ቐንሰለይ",
+              "om": "Maaloo hangaas hir'isi",
+              "aa": "Fadlan qanis",
+              "so": "Fadlan iiga dhim"
+            },
+            {
+              "en": "Thank you, goodbye",
+              "am": "አመሰግናለሁ፣ ደህና ሁን",
+              "ti": "የቐንየለይ፣ ሰላም ኩን",
+              "om": "Galatoomi, nagaatti",
+              "aa": "Gadda gey, nagay",
+              "so": "Mahadsanid, nabad gelyo"
+            }
+          ]
+        },
+        {
+          "key": "Directions_Dialogue",
+          "title": {
+            "en": "Asking directions",
+            "am": "አቅጣጫ መጠየቅ",
+            "ti": "ኣንፈት ምሕታት",
+            "om": "Kallattii gaafachuu",
+            "aa": "Fanti",
+            "so": "Weydiinta jidka"
+          },
+          "items": [
+            {
+              "en": "Where is the station?",
+              "am": "ጣቢያው የት ነው?",
+              "ti": "ጣብያ ኣበይ ኣሎ?",
+              "om": "Buufatni eessa?",
+              "aa": "Station hinnay?",
+              "so": "Saldhigga xaggee?"
+            },
+            {
+              "en": "Go straight",
+              "am": "ቀጥ ብለህ ሂድ",
+              "ti": "ቅኑዕ ኪድ",
+              "om": "Qajeellee deemi",
+              "aa": "Qadi fana",
+              "so": "Si toos u soco"
+            },
+            {
+              "en": "Turn left",
+              "am": "ወደ ግራ ታጠፍ",
+              "ti": "ናብ ጸጋም ጠውይ",
+              "om": "Bitaatti garagalchi",
+              "aa": "Gura garo",
+              "so": "Bidix u leexo"
+            },
+            {
+              "en": "Turn right",
+              "am": "ወደ ቀኝ ታጠፍ",
+              "ti": "ናብ የማን ጠውይ",
+              "om": "Mirgaatti garagalchi",
+              "aa": "Midig garo",
+              "so": "Midig u leexo"
+            },
+            {
+              "en": "It is near",
+              "am": "ቅርብ ነው",
+              "ti": "ቀረባ እዩ",
+              "om": "Dhihoo dha",
+              "aa": "Qarib",
+              "so": "Waa dhow"
+            },
+            {
+              "en": "It is far",
+              "am": "ሩቅ ነው",
+              "ti": "ርሑቕ እዩ",
+              "om": "Fagoo dha",
+              "aa": "Fago",
+              "so": "Waa fog"
+            },
+            {
+              "en": "Stop here",
+              "am": "እዚህ ቁም",
+              "ti": "ኣብዚ ደው በል",
+              "om": "As dhaabi",
+              "aa": "Ta ciggil",
+              "so": "Halkan joogso"
+            },
+            {
+              "en": "Thank you for the help",
+              "am": "ስለ እርዳታህ አመሰግናለሁ",
+              "ti": "ስለ ሓገዝካ የቐንየለይ",
+              "om": "Gargaarsa keef galatoomi",
+              "aa": "Gargaar gadda gey",
+              "so": "Waad ku mahadsan tahay caawinta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Cultural Insights",
+      "title": {
+        "en": "Cultural Insights",
+        "am": "የባህል መረጃ",
+        "ti": "ህብረተሰብና ባህሊ",
+        "om": "Aadaa",
+        "aa": "Aada",
+        "so": "Dhaqanka"
+      },
+      "topics": [
+        {
+          "key": "Culture_Notes",
+          "title": {
+            "en": "Everyday culture",
+            "am": "ዕለታዊ ባህል",
+            "ti": "መዓልታዊ ባህሊ",
+            "om": "Aadaa guyyaa",
+            "aa": "Aada",
+            "so": "Dhaqanka maalinlaha"
+          },
+          "items": [
+            {
+              "en": "Coffee is shared with guests",
+              "am": "ቡና ከእንግዶች ጋር ይጋራል",
+              "ti": "ቡን ምስ ጋሻ ይካፈል",
+              "om": "Buna keessummaa waliin dhugama",
+              "aa": "Bun hiriya wada",
+              "so": "Qaxwada waa la wadaagaa martida"
+            },
+            {
+              "en": "Greet before you ask",
+              "am": "ከመጠየቅህ በፊት ሰላምታ ስጥ",
+              "ti": "ቅድሚ ሕቶ ሰላም በል",
+              "om": "Gaafachuu dura nagaa gaafadhu",
+              "aa": "Nagay dubaah ka hor",
+              "so": "Weydii ka hor salaam"
+            },
+            {
+              "en": "Greet elders first",
+              "am": "ታላላቆችን መጀመሪያ ሰላም በል",
+              "ti": "ኣረጋውያን ቀዳማይ ሰላም በል",
+              "om": "Maanguddoon dursee nagaafadhu",
+              "aa": "Numuk nagay",
+              "so": "Waayeelka marka hore salaam"
+            },
+            {
+              "en": "Food is eaten together",
+              "am": "ምግብ አብሮ ይበላል",
+              "ti": "መግቢ ብሓባር ይብላዕ",
+              "om": "Nyaanni waliin nyaatama",
+              "aa": "Cado wada akke",
+              "so": "Cuntada waa la wada cunaa"
+            },
+            {
+              "en": "Greet with the right hand",
+              "am": "በቀኝ እጅ ሰላም በል",
+              "ti": "ብየማነ ኢድ ሰላም በል",
+              "om": "Harka mirgaatiin nagaafadhu",
+              "aa": "Midig gaba nagay",
+              "so": "Salaanta waa gacanta midig"
+            },
+            {
+              "en": "Injera is a shared plate",
+              "am": "እንጀራ የጋራ ሳህን ነው",
+              "ti": "እንጀራ ሓባራዊ ሳህኒ እዩ",
+              "om": "Buddeen saani waliinii",
+              "aa": "Injera wada",
+              "so": "Canjeerada waa saxan wadaag"
+            },
+            {
+              "en": "A guest is a blessing",
+              "am": "እንግዳ በረከት ነው",
+              "ti": "ጋሻ በረኸት እዩ",
+              "om": "Keessummaan eebba",
+              "aa": "Hiriya baraka",
+              "so": "Martidu waa barako"
+            },
+            {
+              "en": "Learn the local greeting",
+              "am": "የአካባቢውን ሰላምታ ተማር",
+              "ti": "ናይ ከባቢ ሰላም ተማሃር",
+              "om": "Nagaa naannoo baradhu",
+              "aa": "Nagay bar",
+              "so": "Baro salaanta deegaanka"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "key": "Listen_Greetings",
+      "title": {
+        "en": "Greetings",
+        "am": "ሰላምታ",
+        "ti": "ሰላምታ",
+        "om": "Nagaa",
+        "aa": "Nagay",
+        "so": "Salaan"
+      },
+      "items": [
+        {
+          "en": "How are you?",
+          "am": "እንዴት ነህ?",
+          "ti": "ከመይ ኣለኻ?",
+          "om": "Akkam jirta?",
+          "aa": "Nagay le?",
+          "so": "Sidee tahay?"
+        },
+        {
+          "en": "I am fine",
+          "am": "ደህና ነኝ",
+          "ti": "ጽቡቕ ኣለኹ",
+          "om": "Nagaan jira",
+          "aa": "Anu nagay",
+          "so": "Waan fiicanahay"
+        },
+        {
+          "en": "What is your name?",
+          "am": "ስምህ ማን ነው?",
+          "ti": "ሽምካ መን እዩ?",
+          "om": "Maqaan kee eenyu?",
+          "aa": "Migaq ta magah?",
+          "so": "Magacaa?"
+        },
+        {
+          "en": "My name is Abebe",
+          "am": "ስሜ አበበ ነው",
+          "ti": "ሽመይ አበበ እዩ",
+          "om": "Maqaan koo Abebe dha",
+          "aa": "Migaq yi Abebe",
+          "so": "Magacaygu waa Abebe"
+        },
+        {
+          "en": "Nice to meet you",
+          "am": "ስለተዋወቅን ደስ ብሎኛል",
+          "ti": "ምስ ምልላይካ ሓጎሰኒ",
+          "om": "Simannaan gammade",
+          "aa": "Nagay ku arke",
+          "so": "Waan ku faraxsanahay"
+        },
+        {
+          "en": "See you later",
+          "am": "ቆይተን እንገናኝ",
+          "ti": "ድሓር ክንራኸብ",
+          "om": "Booda wal agarra",
+          "aa": "Aqan nagay",
+          "so": "Waan is arki doonaa"
+        },
+        {
+          "en": "Good night",
+          "am": "ደህና እደር",
+          "ti": "ደሓን ለይቲ",
+          "om": "Halkan nagaa",
+          "aa": "Nagay kassow",
+          "so": "Habeen wanaagsan"
+        },
+        {
+          "en": "Welcome",
+          "am": "እንኳን ደህና መጡ",
+          "ti": "እንቋዕ ብደሓን መጻእኩም",
+          "om": "Baga nagaan dhuftan",
+          "aa": "Nagay tuclaya",
+          "so": "Soo dhawoow"
+        }
+      ]
+    },
+    {
+      "key": "Listen_Numbers",
+      "title": {
+        "en": "Numbers",
+        "am": "ቁጥሮች",
+        "ti": "ቁጽርታት",
+        "om": "Lakkoofsota",
+        "aa": "Nambar",
+        "so": "Tirooyinka"
+      },
+      "items": [
+        {
+          "en": "One",
+          "am": "አንድ",
+          "ti": "ሓደ",
+          "om": "Tokko",
+          "aa": "Iniki",
+          "so": "Kow"
+        },
+        {
+          "en": "Two",
+          "am": "ሁለት",
+          "ti": "ክልተ",
+          "om": "Lama",
+          "aa": "Lammay",
+          "so": "Laba"
+        },
+        {
+          "en": "Three",
+          "am": "ሦስት",
+          "ti": "ሰለስተ",
+          "om": "Sadii",
+          "aa": "Sidoh",
+          "so": "Saddex"
+        },
+        {
+          "en": "Four",
+          "am": "አራት",
+          "ti": "ኣርባዕተ",
+          "om": "Afur",
+          "aa": "Ferey",
+          "so": "Afar"
+        },
+        {
+          "en": "Five",
+          "am": "አምስት",
+          "ti": "ሓሙሽተ",
+          "om": "Shan",
+          "aa": "Konoy",
+          "so": "Shan"
+        },
+        {
+          "en": "Six",
+          "am": "ስድስት",
+          "ti": "ሽድሽተ",
+          "om": "Ja'a",
+          "aa": "Lihey",
+          "so": "Lix"
+        },
+        {
+          "en": "Seven",
+          "am": "ሰባት",
+          "ti": "ሸውዓተ",
+          "om": "Torba",
+          "aa": "Malhiin",
+          "so": "Todoba"
+        },
+        {
+          "en": "Eight",
+          "am": "ስምንት",
+          "ti": "ሽሞንተ",
+          "om": "Saddeet",
+          "aa": "Bahar",
+          "so": "Siddeed"
+        }
+      ]
+    },
+    {
+      "key": "Listen_Market",
+      "title": {
+        "en": "At the market",
+        "am": "በገበያ",
+        "ti": "ኣብ ዕዳጋ",
+        "om": "Gabaatti",
+        "aa": "Suuq",
+        "so": "Suuqa"
+      },
+      "items": [
+        {
+          "en": "How much is the bread?",
+          "am": "ዳቦው ስንት ነው?",
+          "ti": "እቲ ባኒ ክንደይ እዩ?",
+          "om": "Daabboon meeqa?",
+          "aa": "Dabbo meqih?",
+          "so": "Rootiga waa immisa?"
+        },
+        {
+          "en": "It is ten birr",
+          "am": "አሥር ብር ነው",
+          "ti": "ዓሰርተ ብር እዩ",
+          "om": "Kurna birrii",
+          "aa": "Tabna bir",
+          "so": "Waa toban birr"
+        },
+        {
+          "en": "I will take two",
+          "am": "ሁለት እወስዳለሁ",
+          "ti": "ክልተ ክወስድ እየ",
+          "om": "Lama fudhadha",
+          "aa": "Lammay faxa",
+          "so": "Laba ayaan qaadanayaa"
+        },
+        {
+          "en": "Do you have coffee?",
+          "am": "ቡና አለ?",
+          "ti": "ቡን ኣሎ ዶ?",
+          "om": "Buna qabdaa?",
+          "aa": "Bun le?",
+          "so": "Qaxwo ma leedahay?"
+        },
+        {
+          "en": "Yes, here it is",
+          "am": "አዎ፣ ይኸው",
+          "ti": "እወ፣ እዚ እዩ",
+          "om": "Eeyye, kunooti",
+          "aa": "Yeey, ta",
+          "so": "Haa, waa kan"
+        },
+        {
+          "en": "That is too expensive",
+          "am": "በጣም ውድ ነው",
+          "ti": "ብጣዕሚ ክቡር እዩ",
+          "om": "Baay'ee gatiidha",
+          "aa": "Mabla qaali",
+          "so": "Waa qaali"
+        },
+        {
+          "en": "Please give a discount",
+          "am": "እባክህ ቀንስልኝ",
+          "ti": "በጃኻ ቐንሰለይ",
+          "om": "Maaloo hangaas hir'isi",
+          "aa": "Fadlan qanis",
+          "so": "Fadlan iiga dhim"
+        },
+        {
+          "en": "Thank you, goodbye",
+          "am": "አመሰግናለሁ፣ ደህና ሁን",
+          "ti": "የቐንየለይ፣ ሰላም ኩን",
+          "om": "Galatoomi, nagaatti",
+          "aa": "Gadda gey, nagay",
+          "so": "Mahadsanid, nabad gelyo"
+        }
+      ]
+    },
+    {
+      "key": "Listen_Directions",
+      "title": {
+        "en": "Directions",
+        "am": "አቅጣጫ",
+        "ti": "ኣንፈት",
+        "om": "Kallattii",
+        "aa": "Fanti",
+        "so": "Jidka"
+      },
+      "items": [
+        {
+          "en": "Where is the station?",
+          "am": "ጣቢያው የት ነው?",
+          "ti": "ጣብያ ኣበይ ኣሎ?",
+          "om": "Buufatni eessa?",
+          "aa": "Station hinnay?",
+          "so": "Saldhigga xaggee?"
+        },
+        {
+          "en": "Go straight",
+          "am": "ቀጥ ብለህ ሂድ",
+          "ti": "ቅኑዕ ኪድ",
+          "om": "Qajeellee deemi",
+          "aa": "Qadi fana",
+          "so": "Si toos u soco"
+        },
+        {
+          "en": "Turn left",
+          "am": "ወደ ግራ ታጠፍ",
+          "ti": "ናብ ጸጋም ጠውይ",
+          "om": "Bitaatti garagalchi",
+          "aa": "Gura garo",
+          "so": "Bidix u leexo"
+        },
+        {
+          "en": "Turn right",
+          "am": "ወደ ቀኝ ታጠፍ",
+          "ti": "ናብ የማን ጠውይ",
+          "om": "Mirgaatti garagalchi",
+          "aa": "Midig garo",
+          "so": "Midig u leexo"
+        },
+        {
+          "en": "It is near",
+          "am": "ቅርብ ነው",
+          "ti": "ቀረባ እዩ",
+          "om": "Dhihoo dha",
+          "aa": "Qarib",
+          "so": "Waa dhow"
+        },
+        {
+          "en": "It is far",
+          "am": "ሩቅ ነው",
+          "ti": "ርሑቕ እዩ",
+          "om": "Fagoo dha",
+          "aa": "Fago",
+          "so": "Waa fog"
+        },
+        {
+          "en": "Stop here",
+          "am": "እዚህ ቁም",
+          "ti": "ኣብዚ ደው በል",
+          "om": "As dhaabi",
+          "aa": "Ta ciggil",
+          "so": "Halkan joogso"
+        },
+        {
+          "en": "Thank you for the help",
+          "am": "ስለ እርዳታህ አመሰግናለሁ",
+          "ti": "ስለ ሓገዝካ የቐንየለይ",
+          "om": "Gargaarsa keef galatoomi",
+          "aa": "Gargaar gadda gey",
+          "so": "Waad ku mahadsan tahay caawinta"
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "key": "Greetings",
+      "title": {
+        "en": "Greetings",
+        "am": "ሰላምታ",
+        "ti": "ሰላምታ",
+        "om": "Nagaa",
+        "aa": "Nagay",
+        "so": "Salaan"
+      },
+      "items": [
+        {
+          "en": "How are you?",
+          "am": "እንዴት ነህ?",
+          "ti": "ከመይ ኣለኻ?",
+          "om": "Akkam jirta?",
+          "aa": "Nagay le?",
+          "so": "Sidee tahay?"
+        },
+        {
+          "en": "I am fine",
+          "am": "ደህና ነኝ",
+          "ti": "ጽቡቕ ኣለኹ",
+          "om": "Nagaan jira",
+          "aa": "Anu nagay",
+          "so": "Waan fiicanahay"
+        },
+        {
+          "en": "What is your name?",
+          "am": "ስምህ ማን ነው?",
+          "ti": "ሽምካ መን እዩ?",
+          "om": "Maqaan kee eenyu?",
+          "aa": "Migaq ta magah?",
+          "so": "Magacaa?"
+        },
+        {
+          "en": "My name is Abebe",
+          "am": "ስሜ አበበ ነው",
+          "ti": "ሽመይ አበበ እዩ",
+          "om": "Maqaan koo Abebe dha",
+          "aa": "Migaq yi Abebe",
+          "so": "Magacaygu waa Abebe"
+        },
+        {
+          "en": "Nice to meet you",
+          "am": "ስለተዋወቅን ደስ ብሎኛል",
+          "ti": "ምስ ምልላይካ ሓጎሰኒ",
+          "om": "Simannaan gammade",
+          "aa": "Nagay ku arke",
+          "so": "Waan ku faraxsanahay"
+        },
+        {
+          "en": "See you later",
+          "am": "ቆይተን እንገናኝ",
+          "ti": "ድሓር ክንራኸብ",
+          "om": "Booda wal agarra",
+          "aa": "Aqan nagay",
+          "so": "Waan is arki doonaa"
+        },
+        {
+          "en": "Good night",
+          "am": "ደህና እደር",
+          "ti": "ደሓን ለይቲ",
+          "om": "Halkan nagaa",
+          "aa": "Nagay kassow",
+          "so": "Habeen wanaagsan"
+        },
+        {
+          "en": "Welcome",
+          "am": "እንኳን ደህና መጡ",
+          "ti": "እንቋዕ ብደሓን መጻእኩም",
+          "om": "Baga nagaan dhuftan",
+          "aa": "Nagay tuclaya",
+          "so": "Soo dhawoow"
+        }
+      ]
+    },
+    {
+      "key": "Introductions",
+      "title": {
+        "en": "Introductions",
+        "am": "መተዋወቅ",
+        "ti": "ምልላይ",
+        "om": "Of ibsuu",
+        "aa": "Migaq",
+        "so": "Isbarasho"
+      },
+      "items": [
+        {
+          "en": "Hello, how are you?",
+          "am": "ሰላም፣ እንዴት ነህ?",
+          "ti": "ሰላም፣ ከመይ ኣለኻ?",
+          "om": "Akkam, akkam jirta?",
+          "aa": "Nagaya, nagay le?",
+          "so": "Salaan, sidee tahay?"
+        },
+        {
+          "en": "I am fine, thank you",
+          "am": "ደህና ነኝ፣ አመሰግናለሁ",
+          "ti": "ጽቡቕ ኣለኹ፣ የቐንየለይ",
+          "om": "Nagaan jira, galatoomi",
+          "aa": "Anu nagay, gadda gey",
+          "so": "Waan fiicanahay, mahadsanid"
+        },
+        {
+          "en": "Where are you from?",
+          "am": "ከየት ነህ?",
+          "ti": "ካበይ ኢኻ?",
+          "om": "Eessaa dhufte?",
+          "aa": "Hinnay tu?",
+          "so": "Xaggee ka timid?"
+        },
+        {
+          "en": "I am from Ethiopia",
+          "am": "ከኢትዮጵያ ነኝ",
+          "ti": "ካብ ኢትዮጵያ እየ",
+          "om": "Itoophiyaa irraa dhufe",
+          "aa": "Itoobiya tu",
+          "so": "Waxaan ka imid Itoobiya"
+        },
+        {
+          "en": "What do you do?",
+          "am": "ሥራህ ምንድን ነው?",
+          "ti": "ስራሕካ እንታይ እዩ?",
+          "om": "Hojii kee maal?",
+          "aa": "Shuquli ta mah?",
+          "so": "Shaqadaadu waa maxay?"
+        },
+        {
+          "en": "I am a student",
+          "am": "ተማሪ ነኝ",
+          "ti": "ተምሃራይ እየ",
+          "om": "Ani barataa dha",
+          "aa": "Anu baratto",
+          "so": "Waxaan ahay arday"
+        },
+        {
+          "en": "Glad to meet you",
+          "am": "ስለተገናኘን ደስ ብሎኛል",
+          "ti": "ምስ ምርኻብካ ሓጎሰኒ",
+          "om": "Wal arguun gammada",
+          "aa": "Nagay ku arke",
+          "so": "Waan ku faraxsanahay inaan ku arko"
+        },
+        {
+          "en": "Goodbye for now",
+          "am": "ለጊዜው ደህና ሁን",
+          "ti": "ንሕጂ ሰላም ኩን",
+          "om": "Ammaaf nagaatti",
+          "aa": "Aqan nagay",
+          "so": "Hadda nabad gelyo"
+        }
+      ]
+    },
+    {
+      "key": "Requests",
+      "title": {
+        "en": "Requests",
+        "am": "ጥያቄዎች",
+        "ti": "ሕቶታት",
+        "om": "Gaaffii",
+        "aa": "Fadlan",
+        "so": "Codsiyo"
+      },
+      "items": [
+        {
+          "en": "Please help me",
+          "am": "እባክህ እርዳኝ",
+          "ti": "በጃኻ ሓግዘኒ",
+          "om": "Maaloo na gargaari",
+          "aa": "Fadlan an gargaari",
+          "so": "Fadlan i caawi"
+        },
+        {
+          "en": "I am sorry",
+          "am": "አዝናለሁ",
+          "ti": "ይቕረታ",
+          "om": "Dhiifama",
+          "aa": "Dhiif",
+          "so": "Waan ka xumahay"
+        },
+        {
+          "en": "No problem",
+          "am": "ምንም አይደል",
+          "ti": "ጸገም የለን",
+          "om": "Rakkoo hin qabu",
+          "aa": "Dhibi maleey",
+          "so": "Wax dhib ah ma jiro"
+        },
+        {
+          "en": "You are welcome",
+          "am": "አንተው",
+          "ti": "ኣይትጸገም",
+          "om": "Gammachuun",
+          "aa": "Nagay",
+          "so": "Adaa mudan"
+        },
+        {
+          "en": "I do not understand",
+          "am": "አልገባኝም",
+          "ti": "ኣይተረድኣንን",
+          "om": "Naaf hin galle",
+          "aa": "Fahim maleey",
+          "so": "Ma fahmin"
+        },
+        {
+          "en": "Please speak slowly",
+          "am": "እባክህ ቀስ በል",
+          "ti": "በጃኻ ቀስ ኢልካ ተዛረብ",
+          "om": "Maaloo suuta jedhi",
+          "aa": "Fadlan suuta dubaah",
+          "so": "Fadlan si tartiib ah u hadal"
+        },
+        {
+          "en": "Please repeat that",
+          "am": "እባክህ ድገምልኝ",
+          "ti": "በጃኻ ደጊምካ በለኒ",
+          "om": "Maaloo irra deebi'i",
+          "aa": "Fadlan daga dubaah",
+          "so": "Fadlan mar kale ii celi"
+        },
+        {
+          "en": "Thank you very much",
+          "am": "በጣም አመሰግናለሁ",
+          "ti": "ብጣዕሚ የቐንየለይ",
+          "om": "Baay'ee galatoomi",
+          "aa": "Gadda gey",
+          "so": "Aad baad u mahadsan tahay"
+        }
+      ]
+    },
+    {
+      "key": "Questions",
+      "title": {
+        "en": "Questions",
+        "am": "ጥያቄ ቃላት",
+        "ti": "ሕቶታት",
+        "om": "Gaaffilee",
+        "aa": "Mah",
+        "so": "Su'aalo"
+      },
+      "items": [
+        {
+          "en": "Who is that?",
+          "am": "ያ ማን ነው?",
+          "ti": "እቲ መን እዩ?",
+          "om": "Sun eenyu?",
+          "aa": "Walih ayyi?",
+          "so": "Kaasi waa kuma?"
+        },
+        {
+          "en": "What is this?",
+          "am": "ይህ ምንድን ነው?",
+          "ti": "እዚ እንታይ እዩ?",
+          "om": "Kun maal?",
+          "aa": "Ta mah?",
+          "so": "Kani waa maxay?"
+        },
+        {
+          "en": "Where are you going?",
+          "am": "ወዴት ትሄዳለህ?",
+          "ti": "ናበይ ትኸይድ?",
+          "om": "Eessa deemta?",
+          "aa": "Hinnay fana?",
+          "so": "Xaggee ayaad u socotaa?"
+        },
+        {
+          "en": "When do we meet?",
+          "am": "መቼ እንገናኛለን?",
+          "ti": "መዓስ ንራኸብ?",
+          "om": "Yoom wal agarra?",
+          "aa": "Marru nagay?",
+          "so": "Goorma ayaan kulannaa?"
+        },
+        {
+          "en": "Why are you late?",
+          "am": "ለምን ዘገየህ?",
+          "ti": "ስለምንታይ ደንጒየካ?",
+          "om": "Maaliif ture?",
+          "aa": "Mah lee?",
+          "so": "Maxaad u soo daahday?"
+        },
+        {
+          "en": "How do you say this?",
+          "am": "ይህን እንዴት ትላለህ?",
+          "ti": "እዚ ከመይ ትብሎ?",
+          "om": "Kana akkamitti jetta?",
+          "aa": "Ta isih tanih?",
+          "so": "Tan sidee baa loo yiraahdaa?"
+        },
+        {
+          "en": "How many do you want?",
+          "am": "ስንት ትፈልጋለህ?",
+          "ti": "ክንደይ ትደሊ?",
+          "om": "Meeqa barbaadda?",
+          "aa": "Meqih faxa?",
+          "so": "Immisa ayaad rabtaa?"
+        },
+        {
+          "en": "Which one do you want?",
+          "am": "የትኛውን ትፈልጋለህ?",
+          "ti": "ኣየናይ ትደሊ?",
+          "om": "Kam barbaadda?",
+          "aa": "Ayyi ta faxa?",
+          "so": "Kee baad rabtaa?"
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "key": "Write_Letters",
+      "title": {
+        "en": "Letters",
+        "am": "ፊደላት",
+        "ti": "ፊደላት",
+        "om": "Qubee",
+        "aa": "Qubee",
+        "so": "Xarfaha"
+      },
+      "items": [
+        {
+          "en": "ha",
+          "am": "ሀ",
+          "ti": "ሀ",
+          "om": "ha",
+          "aa": "ha",
+          "so": "ha"
+        },
+        {
+          "en": "lu",
+          "am": "ሉ",
+          "ti": "ሉ",
+          "om": "lu",
+          "aa": "lu",
+          "so": "lu"
+        },
+        {
+          "en": "mi",
+          "am": "ሚ",
+          "ti": "ሚ",
+          "om": "mi",
+          "aa": "mi",
+          "so": "mi"
+        },
+        {
+          "en": "ra",
+          "am": "ራ",
+          "ti": "ራ",
+          "om": "ra",
+          "aa": "ra",
+          "so": "ra"
+        },
+        {
+          "en": "se",
+          "am": "ሴ",
+          "ti": "ሴ",
+          "om": "se",
+          "aa": "se",
+          "so": "se"
+        },
+        {
+          "en": "bu",
+          "am": "ቡ",
+          "ti": "ቡ",
+          "om": "bu",
+          "aa": "bu",
+          "so": "bu"
+        },
+        {
+          "en": "no",
+          "am": "ኖ",
+          "ti": "ኖ",
+          "om": "no",
+          "aa": "no",
+          "so": "no"
+        },
+        {
+          "en": "go",
+          "am": "ጎ",
+          "ti": "ጎ",
+          "om": "go",
+          "aa": "go",
+          "so": "go"
+        }
+      ]
+    },
+    {
+      "key": "Write_Words",
+      "title": {
+        "en": "Words",
+        "am": "ቃላት",
+        "ti": "ቃላት",
+        "om": "Jechoota",
+        "aa": "Qangara",
+        "so": "Erayo"
+      },
+      "items": [
+        {
+          "en": "Hello",
+          "am": "ሰላም",
+          "ti": "ሰላም",
+          "om": "Akkam",
+          "aa": "Nagaya",
+          "so": "Salaan"
+        },
+        {
+          "en": "Thank you",
+          "am": "አመሰግናለሁ",
+          "ti": "የቐንየለይ",
+          "om": "Galatoomi",
+          "aa": "Gadda gey",
+          "so": "Mahadsanid"
+        },
+        {
+          "en": "Water",
+          "am": "ውሃ",
+          "ti": "ማይ",
+          "om": "Bishaan",
+          "aa": "Lee",
+          "so": "Biyo"
+        },
+        {
+          "en": "Bread",
+          "am": "ዳቦ",
+          "ti": "ባኒ",
+          "om": "Daabboo",
+          "aa": "Dabbo",
+          "so": "Rooti"
+        },
+        {
+          "en": "Mother",
+          "am": "እናት",
+          "ti": "ኣደ",
+          "om": "Haadha",
+          "aa": "Ina",
+          "so": "Hooyo"
+        },
+        {
+          "en": "Father",
+          "am": "አባት",
+          "ti": "ኣቦ",
+          "om": "Abbaa",
+          "aa": "Aba",
+          "so": "Aabo"
+        },
+        {
+          "en": "One",
+          "am": "አንድ",
+          "ti": "ሓደ",
+          "om": "Tokko",
+          "aa": "Iniki",
+          "so": "Kow"
+        },
+        {
+          "en": "House",
+          "am": "ቤት",
+          "ti": "ገዛ",
+          "om": "Mana",
+          "aa": "Buxa",
+          "so": "Guri"
+        }
+      ]
+    }
+  ]
+}

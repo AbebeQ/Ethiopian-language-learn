@@ -1,0 +1,7 @@
+{
+  "name": "ethiopian-languages",
+  "private": true,
+  "dependencies": {
+    "firebase": "^13.4.0"
+  }
+}

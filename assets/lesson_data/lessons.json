@@ -1,0 +1,85 @@
+{
+  "lessons": [
+    {
+      "id": "beginner-greetings",
+      "title": "Everyday greetings",
+      "level": "beginner",
+      "skill": "vocabulary",
+      "sourceText": "Hello",
+      "grammarNote": "Greetings are often used on their own. Match the formality of your greeting to the setting.",
+      "translations": {"am": "ሰላም", "ti": "ሰላም", "om": "Akkam", "aa": "Nagaya", "so": "Salaan", "en": "Hello"}
+    },
+    {
+      "id": "beginner-thanks",
+      "title": "Say thank you",
+      "level": "beginner",
+      "skill": "grammar",
+      "sourceText": "Thank you",
+      "grammarNote": "A short expression of gratitude can stand alone as a complete, polite response.",
+      "translations": {"am": "አመሰግናለሁ", "ti": "የቐንየለይ", "om": "Galatoomi", "aa": "Gadda gey", "so": "Mahadsanid", "en": "Thank you"}
+    },
+    {
+      "id": "beginner-learning",
+      "title": "Introduce what you are learning",
+      "level": "beginner",
+      "skill": "pronunciation",
+      "sourceText": "I am learning a language",
+      "grammarNote": "Use this pattern to describe an activity that is happening now. Listen once, then repeat at a comfortable pace.",
+      "translations": {"am": "ቋንቋ እየተማርኩ ነው", "ti": "ቋንቋ እምሃር ኣለኹ", "om": "Afaan tokko barachaan jira", "aa": "Afak barahiyya", "so": "Waxaan baranayaa luuqad", "en": "I am learning a language"}
+    },
+    {
+      "id": "intermediate-directions",
+      "title": "Ask for a place",
+      "level": "intermediate",
+      "skill": "vocabulary",
+      "sourceText": "Where is the market?",
+      "grammarNote": "A location question commonly combines a place with a word meaning where. Keep the question intonation clear.",
+      "translations": {"am": "ገበያው የት ነው?", "ti": "ዕዳጋ ኣበይ ኣሎ?", "om": "Gabaan eessa jira?", "aa": "Suuq hinnay?", "so": "Suuqa xaggee ku yaal?", "en": "Where is the market?"}
+    },
+    {
+      "id": "intermediate-ordering",
+      "title": "Make a polite request",
+      "level": "intermediate",
+      "skill": "grammar",
+      "sourceText": "I would like water",
+      "grammarNote": "A polite request is often softer than a direct command. Notice how the request is expressed in your selected language.",
+      "translations": {"am": "ውሃ እፈልጋለሁ", "ti": "ማይ እደሊ", "om": "Bishaan nan barbaada", "aa": "Biyo faxa", "so": "Waxaan rabaa biyo", "en": "I would like water"}
+    },
+    {
+      "id": "intermediate-plans",
+      "title": "Talk about a plan",
+      "level": "intermediate",
+      "skill": "pronunciation",
+      "sourceText": "We are going to the station",
+      "grammarNote": "The subject is ‘we’ and the sentence describes movement toward a destination. Listen for the destination phrase.",
+      "translations": {"am": "ወደ ጣቢያው እየሄድን ነው", "ti": "ናብ ጣብያ ንኸይድ ኣለና", "om": "Gara buufataatti deemaa jirra", "aa": "Maqa station fanah", "so": "Waxaan u soconnaa saldhigga", "en": "We are going to the station"}
+    },
+    {
+      "id": "advanced-conditional",
+      "title": "Build a conditional request",
+      "level": "advanced",
+      "skill": "grammar",
+      "sourceText": "If you have time, please help me",
+      "grammarNote": "Conditional sentences connect a situation with its result. Pause briefly after the condition to make the meaning easy to follow.",
+      "translations": {"am": "ጊዜ ካለዎት እባክዎ ይርዱኝ", "ti": "ግዜ እንተሃልዩኩም በጃኹም ሓግዙኒ", "om": "Yeroo yoo qabaatte maaloo na gargaari", "aa": "Waqti leh tanih, an gargaari", "so": "Haddii aad waqti hayso fadlan i caawi", "en": "If you have time, please help me"}
+    },
+    {
+      "id": "advanced-advice",
+      "title": "Respond with appreciation",
+      "level": "advanced",
+      "skill": "vocabulary",
+      "sourceText": "I would appreciate your advice",
+      "grammarNote": "This is a formal way to show that another person's recommendation would be valuable to you.",
+      "translations": {"am": "ምክርዎን በጣም አደንቃለሁ", "ti": "ምኽርኹም ኣዝየ እንተተቐቢለ", "om": "Gorsa kee nan dinqisiifadha", "aa": "Taqabi kee qadrih", "so": "Talooyinkaaga waan qadarin lahaa", "en": "I would appreciate your advice"}
+    },
+    {
+      "id": "advanced-opinion",
+      "title": "Invite a detailed explanation",
+      "level": "advanced",
+      "skill": "pronunciation",
+      "sourceText": "Could you explain your point of view?",
+      "grammarNote": "A modal verb makes the question less direct. Keep the tone open so the question sounds like an invitation to discuss.",
+      "translations": {"am": "አመለካከትዎን ሊያብራሩ ይችላሉ?", "ti": "ርእይቶኹም ከተብርሁ ትኽእሉ?", "om": "Yaada kee naaf ibsuu dandeessaa?", "aa": "Fikra kee baxxaqisak geyta?", "so": "Ma sharxi kartaa aragtidaada?", "en": "Could you explain your point of view?"}
+    }
+  ]
+}

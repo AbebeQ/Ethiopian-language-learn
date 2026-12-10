@@ -1,0 +1,1 @@
+Course illustrations and language-specific images can be stored here.
